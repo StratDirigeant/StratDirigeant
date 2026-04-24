@@ -1,16 +1,13 @@
-## Hi there 👋
+# StratDirigeant
 
-<!--
-**StratDirigeant/StratDirigeant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+StratDirigeant is a platform specialized in optimizing SASU director compensation in France.
 
-Here are some ideas to get you started:
+## SASU Compensation Optimization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Choosing between salary and dividends in a SASU has a major impact on taxation, social charges, and net income.
+
+This project focuses on helping company directors understand and optimize their compensation strategy.
+
+## Learn More
+
+👉 https://www.stratdirigeant.fr/audit-remuneration-sasu/
